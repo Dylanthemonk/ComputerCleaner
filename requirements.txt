@@ -1,0 +1,2 @@
+# Computer Cleaner - Requirements
+psutil>=5.9.0

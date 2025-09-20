@@ -1,0 +1,1 @@
+# Main entry point for Computer Cleaner application
